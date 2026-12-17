@@ -1,76 +1,40 @@
 # Dr. Tatianna Gilliam
 
-<!-- Responsive profile hero (GitHub has no native personal-profile banner field) -->
-<p align="center">
-  <img
-    src="./assets/profile-hero.svg"
-    alt="Dr. Tatianna Gilliam â€” Enterprise AI, Cloud Architecture, ERP Transformation"
-    width="100%"
-  />
-</p>
+**Enterprise AI and cloud architecture for manufacturing ERP**  
+Founder, [Brilliant Brainstorm Intelligence](https://bbiedge.com) · U.S. Navy veteran · DBA
 
-## Technical Portfolio
+I build tools that help planners spot orders at risk, receiving teams investigate shipment discrepancies and executives decide whether an AI project is ready to fund.
 
-Explore enterprise AI, ERP transformation, cloud architecture, technical decisions, and public engineering work:
+[Technical portfolio](https://tmgilliam.github.io/) · [Architecture](https://tmgilliam.github.io/architecture) · [Speaking and advisory](https://tmgilliam.github.io/speaking) · [LinkedIn](https://www.linkedin.com/in/drtatianna-dba/)
 
-**[tmgilliam.github.io](https://tmgilliam.github.io)**
+## Start with the receiving desk
 
-**AI Governance Â· Enterprise Architecture Â· ERP Transformation**
+**The ERP says ten. The distributor says eight. The same report arrives twice.** How many investigations should a receiving team open?
 
-Founder of **Brilliant Brainstorm Intelligence (BBI)**. I build governed AI and operational intelligence systems that connect evidence, human authority, execution, and measurable business outcomes.
+In a synthetic AWS test, two deliveries produced one stored result. One shipment matched and one needed review. The two-unit discrepancy remained visible. A person still needs to confirm what arrived.
 
-Building **BBIOS**, a private human-governed operating system for evidence, decision control, authorized execution, and operational verification. Public work publishes sanitized methods and tools without exposing private operating detail.
+[Inspect the shipment case and replay result](https://tmgilliam.github.io/docs/erp-transformation/distributor-reconciliation)
 
-## Company
+## Three ways to inspect my work
 
-Founder of [Brilliant Brainstorm Intelligence, LLC](https://github.com/Brilliant-Brainstorm-Intelligence-LLC) â€” governed AI, enterprise architecture, and ERP transformation systems that convert complexity into operational proof.
+| Business question | What to inspect | Evidence |
+|---|---|---|
+| Should we fund an AI pilot? | [BBI AI Readiness Diagnostic Kit](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit) | [Released toolkit](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0) with six dimensions and minimum scores for critical risks |
+| Which orders need attention? | [ERP AI Delay Risk](https://github.com/Tmgilliam/erp-ai-delay-risk) | [Scoring code](https://github.com/Tmgilliam/erp-ai-delay-risk/blob/main/src/api.py) for individual and batch review. Model and deployment evidence remain in review. |
+| How do I evaluate an architecture? | [Technical portfolio](https://github.com/Tmgilliam/tmgilliam.github.io) | [Project catalog](https://tmgilliam.github.io/projects) and [build history](https://github.com/Tmgilliam/tmgilliam.github.io/actions) |
 
-- [BBI Edge](https://bbiedge.com)
+## How I make the design decision
 
-## Selected work
+A delivery ID tells me which message arrived. A business event ID tells me which operation should be counted. Keeping both lets an engineer investigate retries without asking operations to resolve a duplicate twice.
 
-Benefit-focused cards for recruiter and engineering review. Status labels are honest.
+I use synthetic examples for public demonstrations. A test can establish what a workflow did under specified conditions. Customer impact requires a measured baseline and follow-up.
 
-### BBI AI Readiness Diagnostic Kit â€” Released
+**Background** · Doctoral research on ERP implementation in manufacturing. Earned Microsoft credentials include Azure Solutions Architect Expert, Azure Administrator Associate and Azure AI Engineer Associate.
 
-| | |
-|---|---|
-| **Problem** | Organizations start AI builds before clarifying decisions, data readiness, human authority, and evidence. |
-| **Benefit** | Scores six readiness dimensions with critical-floor checks and inspectable reports before implementation spend accelerates. |
-| **Recruiter signals** | Public Apache-2.0 release Â· CI across Python 3.11â€“3.14 Â· explicit governance boundaries |
-| **Evidence** | [Repository](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit) Â· [Release v0.1.0](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0) Â· [Portfolio docs](https://tmgilliam.github.io/docs/enterprise-ai/ai-readiness-diagnostic) |
+**Working on a manufacturing exception?** [Connect with me](https://www.linkedin.com/in/drtatianna-dba/) about the decision your team needs to make. Keep customer and order details private.
 
-### Technical Portfolio Hub â€” Released
-
-| | |
-|---|---|
-| **Problem** | Senior technical proof is hard to inspect quickly across architecture, ERP, AI governance, and writing. |
-| **Benefit** | One public Docusaurus hub for projects, ADRs, ERP case patterns, speaking topics, and verified claims. |
-| **Recruiter signals** | GitHub Pages Â· CI / CodeQL / Scorecard Â· Public Proof Gate |
-| **Evidence** | [tmgilliam.github.io](https://tmgilliam.github.io) Â· [Repository](https://github.com/Tmgilliam/tmgilliam.github.io) |
-
-### ERP AI Delay Risk â€” Active / In Review
-
-| | |
-|---|---|
-| **Problem** | Operational delay risk is often inferred late, without a transparent path from ERP-adjacent signals to decision support. |
-| **Benefit** | End-to-end portfolio ML system framing: features, evaluation, API delivery patterns, and executive reporting design. |
-| **Recruiter signals** | Public portfolio artifact Â· related containerized inference work |
-| **Evidence** | [Repository](https://github.com/Tmgilliam/erp-ai-delay-risk) Â· [Case docs](https://tmgilliam.github.io/docs/ai-ml-systems/erp-delay-risk) |
-| **Boundary** | Not presented as a production-deployed commercial product until a public-proof audit passes. |
-
-### Governed Agent Execution Patterns â€” Planned
-
-| | |
-|---|---|
-| **Problem** | Agent demos often omit authorization, evidence boundaries, verification, and escalation. |
-| **Benefit** | Public reference patterns for human authority in agent execution (when released). |
-| **Status** | Planned after diagnostic-kit follow-on work â€” not pin-ready. |
-
-
-## Approved public metadata
-
-Machine-synced from the public-proof registry. Narrative sections above remain human-authored.
+<details>
+<summary>Public project and release register</summary>
 
 <!-- BBI-PUBLIC-AUTO:START -->
 <!-- Generated from Brilliant-Brainstorm-Intelligence-LLC/bbi-public-proof-registry. Do not edit by hand. -->
@@ -114,46 +78,4 @@ Machine-synced from the public-proof registry. Narrative sections above remain h
 
 <!-- BBI-PUBLIC-AUTO:END -->
 
-## How I work
-
-- **Evidence-first:** claims trace to sources, assumptions, or clearly labeled recommendations.
-- **Governed:** human authority remains explicit where consequences matter.
-- **Operational:** systems complete work, verify results, and update the source of truth.
-- **Reusable:** substantial builds produce public-safe methods, examples, or ADRs.
-- **Honest:** prototypes and planned work are labeled; private systems stay private.
-
-## Public build standard
-
-Every public repository should answer five questions quickly:
-
-1. What problem does this solve?
-2. Who is it for?
-3. How do I run it?
-4. What evidence shows that it works?
-5. What are its limitations?
-
-## Profile pins (audited)
-
-GitHub pins are set in the UI (no public pin API). Target order once each item is public-proof ready:
-
-1. `tmgilliam.github.io`
-2. `bbi-ai-readiness-diagnostic-kit`
-3. `erp-ai-delay-risk` â€” only after public-proof / production audit
-4. `governed-agent-execution-patterns` â€” once released
-5. `mtp-erp-transformation-casebook` â€” once sanitized and released
-6. One strong external contribution or cloud/infrastructure project
-
-**Do not pin:** private BBIOS, unfinished SafeSignal, comedy/studios work, empty roadmaps, or ambition-without-evidence repositories.
-
-See [`PROFILE_PIN_CHECKLIST.md`](./PROFILE_PIN_CHECKLIST.md).
-
-## Connect
-
-- [Technical portfolio](https://tmgilliam.github.io)
-- [Speaking & advisory](https://tmgilliam.github.io/speaking)
-- [BBI Edge](https://bbiedge.com)
-- [LinkedIn](https://www.linkedin.com/in/drtatianna-dba)
-
----
-
-> Build the system. Prove the work. Make history.
+</details>
