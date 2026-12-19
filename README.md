@@ -1,7 +1,7 @@
 # Dr. Tatianna Gilliam
 
 **Enterprise AI and cloud architecture for manufacturing ERP**  
-Founder, [Brilliant Brainstorm Intelligence](https://bbiedge.com) · U.S. Navy veteran · DBA
+Founder, [Brilliant Brainstorm Intelligence](https://www.bbiedge.com/about) · U.S. Navy veteran · DBA
 
 I build tools that help planners spot orders at risk, receiving teams investigate shipment discrepancies and executives decide whether an AI project is ready to fund.
 
@@ -13,7 +13,9 @@ I build tools that help planners spot orders at risk, receiving teams investigat
 
 In a synthetic AWS test, two deliveries produced one stored result. One shipment matched and one needed review. The two-unit discrepancy remained visible. A person still needs to confirm what arrived.
 
-[Inspect the shipment case and replay result](https://tmgilliam.github.io/docs/erp-transformation/distributor-reconciliation)
+[Try the shipment demo](https://tmgilliam.github.io/shipments) · [Inspect the shipment case and replay result](https://tmgilliam.github.io/docs/erp-transformation/distributor-reconciliation)
+
+For manufacturing teams deciding whether to automate an ERP workflow, [BBI’s AI Pre-Flight](https://www.bbiedge.com/work/diagnostic) delivers a written recommendation on what to fix before investing.
 
 ## Three ways to inspect my work
 
