@@ -79,5 +79,4 @@ I use synthetic examples for public demonstrations. A test can establish what a 
 - [Technical Portfolio](https://tmgilliam.github.io)
 
 <!-- BBI-PUBLIC-AUTO:END -->
-
 </details>
